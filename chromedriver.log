@@ -1,0 +1,494 @@
+[1726828546.303][INFO]: Starting ChromeDriver 129.0.6668.58 (81a06fb873a9b386848719cf9f93e59579fb5d4b-refs/branch-heads/6668@{#1318}) on port 25098
+[1726828546.303][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1726828546.311][INFO]: ChromeDriver was started successfully on port 25098
+[1726828547.130][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND InitSession {
+   "capabilities": {
+      "firstMatch": [ {
+         "browserName": "chrome",
+         "goog:chromeOptions": {
+            "args": [  ],
+            "extensions": [  ]
+         },
+         "goog:loggingPrefs": {
+            "browser": "ALL",
+            "driver": "ALL"
+         }
+      } ]
+   }
+}
+[1726828547.142][INFO]: Browser search. Trying... C:\Users\Himanshu Pandey\.cache\selenium\chromedriver\win64\129.0.6668.58\chrome.exe
+[1726828547.142][INFO]: Browser search. Trying... C:\Users\Himanshu Pandey\.cache\selenium\chromedriver\win64\129.0.6668.58\chrome.exe
+[1726828547.142][INFO]: Browser search. Trying... C:\Users\Himanshu Pandey\.cache\selenium\chromedriver\win64\129.0.6668.58\chromium.exe
+[1726828547.146][INFO]: Browser search. Trying... C:\Users\Himanshu Pandey\AppData\Local\Google\Chrome\Application\chrome.exe
+[1726828547.146][INFO]: Browser search. Found at  C:\Users\Himanshu Pandey\AppData\Local\Google\Chrome\Application\chrome.exe
+[1726828547.147][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1726828547.148][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1726828547.150][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1726828547.150][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1726828547.152][INFO]: Launching chrome: "C:\Users\Himanshu Pandey\AppData\Local\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\HIMANS~1\AppData\Local\Temp\scoped_dir540_1258119719" data:,
+[1726828548.113][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1726828548.128][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "129.0.6668.59",
+      "chrome": {
+         "chromedriverVersion": "129.0.6668.58 (81a06fb873a9b386848719cf9f93e59579fb5d4b-refs/branch-heads/6668@{#1318})",
+         "userDataDir": "C:\\Users\\HIMANS~1\\AppData\\Local\\Temp\\scoped_dir540_1258119719"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:49766"
+      },
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "windows",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "webauthn:extension:minPinLength": true,
+      "webauthn:extension:prf": true,
+      "webauthn:virtualAuthenticators": true
+   },
+   "sessionId": "3f99fbf1acc0042fd4cbab3ad4e3994b"
+}
+[1726828548.523][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND MaximizeWindow {
+}
+[1726828548.523][INFO]: Waiting for pending navigations...
+[1726828548.528][INFO]: Done waiting for pending navigations. Status: ok
+[1726828548.587][INFO]: Waiting for pending navigations...
+[1726828548.588][INFO]: Done waiting for pending navigations. Status: ok
+[1726828548.588][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE MaximizeWindow {
+   "height": 876,
+   "width": 1616,
+   "x": -8,
+   "y": -8
+}
+[1726828548.598][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND SetTimeouts {
+   "implicit": 30000
+}
+[1726828548.598][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE SetTimeouts
+[1726828548.607][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND Navigate {
+   "url": "https://www.amazon.in/"
+}
+[1726828548.607][INFO]: Waiting for pending navigations...
+[1726828548.608][INFO]: Done waiting for pending navigations. Status: ok
+[1726828549.024][INFO]: Waiting for pending navigations...
+[1726828551.632][INFO]: Done waiting for pending navigations. Status: ok
+[1726828551.632][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE Navigate
+[1726828551.653][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetUrl {
+}
+[1726828551.653][INFO]: Waiting for pending navigations...
+[1726828551.757][INFO]: Done waiting for pending navigations. Status: ok
+[1726828551.864][INFO]: Waiting for pending navigations...
+[1726828551.885][INFO]: Done waiting for pending navigations. Status: ok
+[1726828551.885][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetUrl "https://www.amazon.in/"
+[1726828551.923][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND FindElement {
+   "using": "css selector",
+   "value": "#twotabsearchtextbox"
+}
+[1726828551.923][INFO]: Waiting for pending navigations...
+[1726828552.227][INFO]: Done waiting for pending navigations. Status: ok
+[1726828552.520][INFO]: Waiting for pending navigations...
+[1726828552.551][INFO]: Done waiting for pending navigations. Status: ok
+[1726828552.551][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.024DA7F03D54AB2BEE44F0E66C925D34.e.43"
+}
+[1726828552.568][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND TypeElement {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.024DA7F03D54AB2BEE44F0E66C925D34.e.43",
+   "text": "laptop",
+   "value": [ "l", "a", "p", "t", "o", "p" ]
+}
+[1726828552.568][INFO]: Waiting for pending navigations...
+[1726828552.586][INFO]: Done waiting for pending navigations. Status: ok
+[1726828553.161][INFO]: Waiting for pending navigations...
+[1726828553.166][INFO]: Done waiting for pending navigations. Status: ok
+[1726828553.166][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE TypeElement
+[1726828553.182][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND TypeElement {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.024DA7F03D54AB2BEE44F0E66C925D34.e.43",
+   "text": "",
+   "value": [ "" ]
+}
+[1726828553.182][INFO]: Waiting for pending navigations...
+[1726828553.183][INFO]: Done waiting for pending navigations. Status: ok
+[1726828553.286][INFO]: Waiting for pending navigations...
+[1726828556.691][INFO]: Done waiting for pending navigations. Status: ok
+[1726828556.691][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE TypeElement
+[1726828556.722][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND FindElements {
+   "using": "css selector",
+   "value": ".s-result-item h2 span"
+}
+[1726828556.722][INFO]: Waiting for pending navigations...
+[1726828556.802][INFO]: Done waiting for pending navigations. Status: ok
+[1726828556.949][INFO]: Waiting for pending navigations...
+[1726828557.022][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.022][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.408"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.416"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.417"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.418"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.419"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.420"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.421"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.422"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.423"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.424"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.425"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.426"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.427"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.428"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.429"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.430"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.431"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.432"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.433"
+}, "..." ]
+[1726828557.085][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.408"
+}
+[1726828557.085][INFO]: Waiting for pending navigations...
+[1726828557.111][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.194][INFO]: Waiting for pending navigations...
+[1726828557.200][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.200][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Acer [Smartchoice] Aspire Lite AMD Ryzen 7 5700U Premium Thin and Light Laptop (Windows 11 Home/16 GB RAM/512 GB SSD/MSO) AL15-41 with 39.62 cm (15.6\") Full HD Display, Metal Body, Steel Gray, 1.6 KG"
+[1726828557.205][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.416"
+}
+[1726828557.205][INFO]: Waiting for pending navigations...
+[1726828557.206][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.217][INFO]: Waiting for pending navigations...
+[1726828557.218][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.218][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Dell 15 Thin & Light Laptop, Intel Core i5-1235U Processor/16GB DDR4 + 512GB SSD/Intel UHD Graphics/15 (38cm) FHD Display/Windows 11 + MSO'21/15 Month McAfee/Carbon Black/Spill-Resistant KB/1.69kg"
+[1726828557.222][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.417"
+}
+[1726828557.222][INFO]: Waiting for pending navigations...
+[1726828557.231][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.243][INFO]: Waiting for pending navigations...
+[1726828557.245][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.245][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "(Refurbished) Lenovo ThinkPad 6th Gen Intel Core i5 Thin & Light HD Laptop (16GB RAM / 512GB SSD /14\" (35.6 cm) HD/Windows 11/MS Office/WiFi/Webcam/Intel Graphics), Black"
+[1726828557.250][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.418"
+}
+[1726828557.250][INFO]: Waiting for pending navigations...
+[1726828557.252][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.264][INFO]: Waiting for pending navigations...
+[1726828557.265][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.265][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "HP Laptop 15s, AMD Ryzen 3 5300U, 15.6-inch (39.6 cm), FHD, 8GB DDR4, 512GB SSD, AMD Radeon Graphics, Thin & Light, Dual Speakers (Win 11, MSO 2019, Silver, 1.69 kg), eq2143AU"
+[1726828557.271][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.419"
+}
+[1726828557.271][INFO]: Waiting for pending navigations...
+[1726828557.272][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.284][INFO]: Waiting for pending navigations...
+[1726828557.285][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.285][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Acer Aspire 3 Laptop Intel Core Celeron N4500 Processor Laptop (8 GB LPDDR4X SDRAM/512 GB SSD/Win11 Home/38 WHR/HD Webcam) A325-45 with 39.63 cm (15.6\") HD Display, Pure Silver, 1.5 KG"
+[1726828557.289][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.420"
+}
+[1726828557.289][INFO]: Waiting for pending navigations...
+[1726828557.290][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.302][INFO]: Waiting for pending navigations...
+[1726828557.303][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.303][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Lenovo IdeaPad Slim 1 AMD Ryzen 5 5500U 15.6\" HD Thin and Light Laptop (16GB/512GB SSD/Windows 11 Home/MS Office 2021/1Yr ADP Free/Cloud Grey/1.61Kg), 82R400ERIN"
+[1726828557.308][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.421"
+}
+[1726828557.308][INFO]: Waiting for pending navigations...
+[1726828557.309][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.319][INFO]: Waiting for pending navigations...
+[1726828557.320][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.320][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "ASUS Vivobook 15 (2023), Intel Core i3-1315U 13th Gen, 15.6\" (39.62 cms) FHD, Thin and Light Laptop (8GB/512GB SSD/Windows 11/Office 2021/Fingerprint/Silver/1.7 kg), X1504VA-NJ324WS"
+[1726828557.332][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.422"
+}
+[1726828557.332][INFO]: Waiting for pending navigations...
+[1726828557.334][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.348][INFO]: Waiting for pending navigations...
+[1726828557.349][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.349][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Lenovo IdeaPad Slim 3 13th Gen Intel Core i7-13620H 15\" (38.1cm) FHD IPS 300 Nits Thin & Light Laptop (16GB/512GB SSD/Win 11/MSO 21/1Yr ADP Free/Alexa Built-in/3 mon Game Pass/Grey/1.6Kg), 83EM008GIN"
+[1726828557.354][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.423"
+}
+[1726828557.354][INFO]: Waiting for pending navigations...
+[1726828557.355][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.369][INFO]: Waiting for pending navigations...
+[1726828557.370][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.370][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "HP Laptop 15s, Intel Celeron N4500, 15.6-inch (39.6 cm), HD, 8GB DDR4, 512GB SSD, Intel UHD Graphics, 720p HD Camera, Thin & Light, Dual Speakers (Win 11, Black, 1.65 kg), fq3066TU"
+[1726828557.379][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.424"
+}
+[1726828557.379][INFO]: Waiting for pending navigations...
+[1726828557.380][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.394][INFO]: Waiting for pending navigations...
+[1726828557.395][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.395][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Acer Nitro V Gaming Laptop 13th Gen Intel Core i5-13420H with RTX 3050 Graphics 6 GB VRAM, 144Hz Display (16 GB DDR5/512GB SSD/Windows 11 Home/Wi-Fi 6),15.6\"(39.6cms) FHD ANV15-51"
+[1726828557.400][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.425"
+}
+[1726828557.400][INFO]: Waiting for pending navigations...
+[1726828557.402][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.415][INFO]: Waiting for pending navigations...
+[1726828557.416][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.416][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Lenovo V15 G2 15.6\" FHD Anti-Glare Business Laptop, Intel Celeron N4500, 8GB RAM, 256 SSD, Intel UHD Graphics, HD Camera, HD Audio, Wi-Fi, Bluetooth, Windows 11, Black,"
+[1726828557.430][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.426"
+}
+[1726828557.430][INFO]: Waiting for pending navigations...
+[1726828557.431][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.447][INFO]: Waiting for pending navigations...
+[1726828557.448][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.448][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "(Refurbished) Lenovo ThinkPad 5th Gen Intel Core i5 Thin & Light HD Laptop (8 GB RAM/256 GB SSD/14\" (35.6 cm) HD/Windows 10 Pro/MS Office/WiFi/Webcam/Intel Graphics), Black"
+[1726828557.453][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.427"
+}
+[1726828557.453][INFO]: Waiting for pending navigations...
+[1726828557.454][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.464][INFO]: Waiting for pending navigations...
+[1726828557.465][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.465][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "ASUS Vivobook 15, Intel Celeron N4020, 15.6\" (39.62 cms) HD, Thin and Light Laptop (8GB/512GB SSD/Integrated Graphics/Windows 11/Office 2021/Silver/1.8 kg), X515MA-BR022WS"
+[1726828557.469][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.428"
+}
+[1726828557.469][INFO]: Waiting for pending navigations...
+[1726828557.470][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.480][INFO]: Waiting for pending navigations...
+[1726828557.480][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.480][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Chuwi HeroBook Pro 14.1'' Intel Celeron N4020 Laptop with 8GB RAM, 256GB SSD, Windows 11, 1TB Expand, FHD IPS, Ultra Slim, USB3.0, Mini-HDMI, Webcam"
+[1726828557.484][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.429"
+}
+[1726828557.484][INFO]: Waiting for pending navigations...
+[1726828557.485][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.498][INFO]: Waiting for pending navigations...
+[1726828557.500][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.500][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "ASUS Vivobook Go 15, Intel Celeron N4500, 15.6\"(39.62cm) FHD 16:9 60 Hz, Thin & Light Laptop (8GB RAM/512 SSD/Intel HD Graphics/Win 11/Office 2021/Fingerprint Sensor/Star Black/1.57 Kg),E510KA-EJ011WS"
+[1726828557.504][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.430"
+}
+[1726828557.504][INFO]: Waiting for pending navigations...
+[1726828557.505][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.519][INFO]: Waiting for pending navigations...
+[1726828557.520][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.520][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "MSI Thin 15, Intel Core i5-13420H, 40CM FHD 144Hz Gaming Laptop(8GB/512GB NVMe SSD/Windows 11 Home/NVIDIA GeForce RTX 2050,GDDR6 4GB /Cosmos Gray/1.86Kg), B13UCX-1808IN"
+[1726828557.526][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.431"
+}
+[1726828557.526][INFO]: Waiting for pending navigations...
+[1726828557.527][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.536][INFO]: Waiting for pending navigations...
+[1726828557.537][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.537][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Dell Inspiron 7441 Plus Laptop, Built-in AI Snapdragon X Plus X1P-64-100, 16GB LPDDR5X + 512GB SSD, Qualcomm GPU, 14\"(35.56cm) 16:10 QHD+ (2560x1600) Touch 400 nits, Backlit KB + FPR, Ice Blue, 1.4 kg"
+[1726828557.541][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.432"
+}
+[1726828557.542][INFO]: Waiting for pending navigations...
+[1726828557.542][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.553][INFO]: Waiting for pending navigations...
+[1726828557.553][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.553][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "WALKENT Stylish 15.6\" Laptop Bag, Premium Leather, Waterproof, Backpack with Front & Side Pockets for Travel Office College Men Women - Ritzy, 28 L"
+[1726828557.562][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.433"
+}
+[1726828557.562][INFO]: Waiting for pending navigations...
+[1726828557.563][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.573][INFO]: Waiting for pending navigations...
+[1726828557.574][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.574][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Acer Aspire Lite AMD Ryzen 5 5500U Premium Thin and Light Laptop (16 GB RAM/512 GB SSD/Windows 11 Home) AL15-41, 39.62 cm (15.6\") Full HD Display, Metal Body, Steel Gray, 1.59 KG"
+[1726828557.577][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.434"
+}
+[1726828557.577][INFO]: Waiting for pending navigations...
+[1726828557.578][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.589][INFO]: Waiting for pending navigations...
+[1726828557.590][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.590][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Apple MacBook Air Laptop M1 chip, 13.3-inch/33.74 cm Retina Display, 8GB RAM, 256GB SSD Storage, Backlit Keyboard, FaceTime HD Camera, Touch ID. Works with iPhone/iPad; Space Grey"
+[1726828557.594][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.435"
+}
+[1726828557.594][INFO]: Waiting for pending navigations...
+[1726828557.595][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.606][INFO]: Waiting for pending navigations...
+[1726828557.607][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.607][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Lenovo IdeaPad Slim 3 13th Gen Intel Core i7-13620H 15\" (38.1cm) FHD IPS 300 Nits Thin & Light Laptop (16GB/512GB SSD/Win 11/MSO 21/1Yr ADP Free/Alexa Built-in/3 mon Game Pass/Grey/1.6Kg), 83EM008GIN"
+[1726828557.611][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.436"
+}
+[1726828557.611][INFO]: Waiting for pending navigations...
+[1726828557.612][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.669][INFO]: Waiting for pending navigations...
+[1726828557.670][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.670][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Lenovo IdeaPad Slim 1 Intel Core Celeron N4020 14\" HD Thin and Light Laptop (8GB/512GB SSD/Windows 11 Home/Office 21/1Yr Warranty/Cloud Grey/1.3Kg), 82V6009LIN"
+[1726828557.676][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.437"
+}
+[1726828557.676][INFO]: Waiting for pending navigations...
+[1726828557.677][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.690][INFO]: Waiting for pending navigations...
+[1726828557.691][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.691][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Acer Aspire Lite 12th Gen Intel Core i3-1215U Premium Metal Laptop (Windows 11 Home/8 GB RAM/512GB SSD) AL15-52, 39.62cm (15.6\") Full HD Display, Metal Body, Steel Gray, 1.59 Kg"
+[1726828557.695][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.438"
+}
+[1726828557.695][INFO]: Waiting for pending navigations...
+[1726828557.696][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.708][INFO]: Waiting for pending navigations...
+[1726828557.708][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.708][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Dell [Smartchoice]15 Thin & Light Laptop, 12th Gen Intel Core i3-1215U Processor/ 8GB + 512GB SSD/Intel UHD Graphics/15\"(38 cm)FHD/Windows 11 + MSO'21/15 Month McAfee/Spill-Resistant KB/Black/1.48kg"
+[1726828557.712][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.439"
+}
+[1726828557.712][INFO]: Waiting for pending navigations...
+[1726828557.713][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.723][INFO]: Waiting for pending navigations...
+[1726828557.724][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.724][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "MSI Modern 15, Intel 12th Gen. i3-1215U, 40CM FHD 60Hz Laptop (8GB/512GB NVMe SSD/Windows 11 Home/Intel UHD Graphics/Classic Black/1.7Kg), B12M-613IN"
+[1726828557.727][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.440"
+}
+[1726828557.727][INFO]: Waiting for pending navigations...
+[1726828557.728][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.738][INFO]: Waiting for pending navigations...
+[1726828557.739][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.739][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "HP Laptop 15s, AMD Ryzen 3 5300U, 15.6-inch (39.6 cm), FHD, 8GB DDR4, 512GB SSD, AMD Radeon graphics, Thin & light, Dual speakers (Win 11, MSO 2021, Silver, 1.69 kg), eq2212AU"
+[1726828557.742][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.441"
+}
+[1726828557.743][INFO]: Waiting for pending navigations...
+[1726828557.743][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.753][INFO]: Waiting for pending navigations...
+[1726828557.753][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.754][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "Dell [Smartchoice]15 Thin & Light Laptop, 12th Gen Intel Core i3-1215U Processor/ 8GB + 512GB SSD/Intel UHD Graphics/15\"(38 cm)FHD/Windows 11 + MSO'21/15 Month McAfee/Spill-Resistant KB/Black/1.48kg"
+[1726828557.763][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.442"
+}
+[1726828557.763][INFO]: Waiting for pending navigations...
+[1726828557.764][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.776][INFO]: Waiting for pending navigations...
+[1726828557.777][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.777][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "MSI Thin 15, Intel 13th Gen. Core i7-13620H, 40CM FHD 144Hz Gaming Laptop(16GB/512GB NVMe SSD/Windows 11 Home/NVIDIA GeForce RTX 2050,GDDR6 4GB /Cosmos Gray/1.86Kg), B13UCX-1806IN"
+[1726828557.780][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetElementText {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.443"
+}
+[1726828557.780][INFO]: Waiting for pending navigations...
+[1726828557.782][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.792][INFO]: Waiting for pending navigations...
+[1726828557.793][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.793][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetElementText "McAfee Total Protection license- 1 PC, 3 Years (Activation Key Card)"
+[1726828557.797][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//*[@id=\"nav-xshop\"]/a[9]"
+}
+[1726828557.797][INFO]: Waiting for pending navigations...
+[1726828557.799][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.824][INFO]: Waiting for pending navigations...
+[1726828557.825][INFO]: Done waiting for pending navigations. Status: ok
+[1726828557.825][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.444"
+}
+[1726828557.829][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND ClickElement {
+   "id": "f.6901CB0A473C5E283EF2DE78B8EC354A.d.A143255CF5E4176268299C2718B3EC6A.e.444"
+}
+[1726828557.830][INFO]: Waiting for pending navigations...
+[1726828557.831][INFO]: Done waiting for pending navigations. Status: ok
+[1726828558.055][INFO]: Waiting for pending navigations...
+[1726828559.717][INFO]: Done waiting for pending navigations. Status: ok
+[1726828559.717][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE ClickElement
+[1726828559.724][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND GetUrl {
+}
+[1726828559.724][INFO]: Waiting for pending navigations...
+[1726828559.727][INFO]: Done waiting for pending navigations. Status: ok
+[1726828559.731][INFO]: Waiting for pending navigations...
+[1726828559.732][INFO]: Done waiting for pending navigations. Status: ok
+[1726828559.732][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE GetUrl "https://www.amazon.in/electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics"
+[1726828559.735][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] COMMAND CloseWindow {
+}
+[1726828560.356][INFO]: [3f99fbf1acc0042fd4cbab3ad4e3994b] RESPONSE CloseWindow [  ]
